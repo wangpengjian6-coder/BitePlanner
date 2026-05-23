@@ -1,0 +1,95 @@
+==============================
+          BitePlanner
+    Student Meal Suggestion
+==============================
+
+Main Menu
+1. Get a meal suggestion
+2. View suggestion history
+3. View meal database
+4. Exit
+> 1
+
+What type of food do you want?
+Options: any, chinese, korean, fitness, mexican, american, italian
+> japanese
+Invalid input. Please choose one of the listed options.
+
+What type of food do you want?
+Options: any, chinese, korean, fitness, mexican, american, italian
+> fitness
+
+How do you feel today?
+Options: happy, sad, stressed, tired, calm, busy
+> tired
+
+How hungry are you?
+Options: low, medium, high
+> high
+
+Do you want spicy food?
+Options: yes, no
+> no
+
+What is your budget?
+Options: low, medium, high
+> high
+
+What is your fitness goal?
+Options: weight loss, balanced, muscle gain
+> muscle gain
+
+Enter ingredients you already have.
+Example: chicken, rice, egg
+If you do not want to enter any, press Enter.
+> rice
+
+==============================
+       BitePlanner Result
+==============================
+
+Top 3 matches:
+1. Lean Beef Rice Bowl - Score: 19
+2. Teriyaki Chicken Bowl - Score: 12
+3. Korean Beef Sweet Potato Bowl - Score: 12
+
+Recommended meal: Lean Beef Rice Bowl
+Cuisine: fitness
+Estimated calories: 680 kcal
+Cooking time: 25 minutes
+Protein: 48 g
+Ingredients:
+- beef
+- rice
+- broccoli
+- tomato
+
+Final match score: 19
+
+Why this meal?
+It matches: cuisine, mood, hunger level, spicy preference, budget, fitness goal, 1 ingredient(s) you already have, higher protein.
+
+Shopping List:
+- beef
+- broccoli
+- tomato
+
+This suggestion has been saved to history.csv.
+
+Main Menu
+1. Get a meal suggestion
+2. View suggestion history
+3. View meal database
+4. Exit
+> 2
+
+===== Suggestion History =====
+1. 2026-05-24 00:34 - Lean Beef Rice Bowl - Score: 19
+
+Main Menu
+1. Get a meal suggestion
+2. View suggestion history
+3. View meal database
+4. Exit
+> 4
+Thank you for using BitePlanner!

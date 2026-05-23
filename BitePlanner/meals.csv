@@ -1,0 +1,31 @@
+name,cuisine,mood,hunger,spicy,budget,goal,calories,cooking_time,protein,ingredients
+Chicken Rice Bowl,chinese,tired,high,no,medium,balanced,650,25,38,chicken;rice;bok choy;carrot
+Tomato Egg Rice,chinese,calm,medium,no,low,balanced,520,15,22,egg;tomato;rice;spring onion
+Mapo Tofu Rice Bowl,chinese,stressed,high,yes,low,balanced,680,25,34,tofu;rice;minced beef;chilli;spring onion
+Beef Noodle Soup,chinese,sad,high,no,medium,muscle gain,720,35,42,beef;noodles;bok choy;mushroom
+Steamed Fish Rice Set,chinese,calm,medium,no,high,weight loss,540,25,40,fish;rice;broccoli;ginger
+Bibimbap,korean,happy,high,yes,medium,balanced,700,30,36,rice;beef;egg;spinach;carrot;kimchi
+Kimchi Fried Rice,korean,busy,high,yes,low,balanced,620,20,25,kimchi;rice;egg;spring onion
+Teriyaki Chicken Bowl,korean,happy,high,no,medium,muscle gain,780,25,45,chicken;rice;broccoli;teriyaki sauce
+Tofu Kimchi Rice Bowl,korean,stressed,medium,yes,low,weight loss,520,20,28,tofu;rice;kimchi;cabbage
+Korean Beef Sweet Potato Bowl,korean,tired,high,no,high,muscle gain,760,30,46,beef;sweet potato;spinach;sesame
+Salmon Rice Bowl,fitness,calm,medium,no,high,weight loss,560,20,38,salmon;rice;lettuce;avocado;cucumber
+Lean Beef Rice Bowl,fitness,tired,high,no,high,muscle gain,680,25,48,beef;rice;broccoli;tomato
+Chicken Quinoa Bowl,fitness,busy,medium,no,medium,balanced,590,20,42,chicken;quinoa;spinach;corn
+Tuna Pasta Salad,fitness,stressed,medium,no,low,muscle gain,640,18,40,tuna;pasta;lettuce;corn
+Greek Yogurt Oat Bowl,fitness,calm,low,no,low,weight loss,380,5,24,greek yogurt;oats;banana;berries
+Chicken Tomato Pasta,italian,happy,high,no,medium,muscle gain,760,25,45,chicken;pasta;tomato;spinach
+Tuna Pesto Pasta,italian,stressed,medium,no,medium,balanced,620,20,36,tuna;pasta;pesto;peas
+Vegetable Risotto,italian,calm,medium,no,low,balanced,580,30,18,rice;mushroom;peas;parmesan
+Turkey Meatball Spaghetti,italian,tired,high,no,high,muscle gain,780,35,48,turkey;pasta;tomato;parmesan
+Caprese Chicken Salad,italian,calm,low,no,high,weight loss,460,15,38,chicken;tomato;mozzarella;lettuce
+Chicken Burrito Bowl,mexican,happy,high,yes,medium,muscle gain,760,30,46,chicken;rice;beans;corn;salsa
+Bean Taco Bowl,mexican,busy,medium,yes,low,balanced,590,20,24,beans;rice;lettuce;tomato;salsa
+Beef Fajita Rice Bowl,mexican,happy,high,yes,high,muscle gain,820,30,48,beef;rice;capsicum;onion
+Veggie Quesadilla,mexican,calm,medium,no,low,balanced,620,15,26,tortilla;cheese;beans;capsicum
+Fish Taco Plate,mexican,tired,medium,no,medium,weight loss,540,25,35,fish;tortilla;cabbage;avocado
+Egg Breakfast Sandwich,american,busy,medium,no,low,balanced,520,10,22,egg;bread;cheese;lettuce
+Turkey Avocado Wrap,american,calm,medium,no,medium,weight loss,500,12,34,turkey;tortilla;avocado;lettuce
+Beef Burger Plate,american,happy,high,no,high,balanced,850,25,42,beef;bun;lettuce;tomato;potato
+Chicken Sweet Potato Plate,american,tired,high,no,medium,muscle gain,720,30,44,chicken;sweet potato;broccoli;corn
+Vegetable Omelette Toast,american,tired,low,no,low,weight loss,430,12,26,egg;bread;mushroom;spinach;tomato
